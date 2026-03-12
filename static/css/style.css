@@ -1,0 +1,22 @@
+.hero{
+    height: 500px;
+    object-fit: cover;
+}
+.myimg{
+    height: 300px;
+    object-fit: cover;
+    width: 100% ;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+button.hover{
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
